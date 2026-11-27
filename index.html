@@ -1,0 +1,1495 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Medife — Signature Success Review | Diciembre 2026</title>
+<style>
+  :root {
+    color-scheme: light;
+    --navy: #001E5B;
+    --blue: #0A2FD6;
+    --blue-mid: #1657A8;
+    --blue-light: #E8EFFA;
+    --blue-xlight: #F4F7FC;
+    --gray-dark: #374151;
+    --gray: #6B7280;
+    --gray-light: #E5E7EB;
+    --white: #FFFFFF;
+    --green: #16A34A;
+    --green-light: #DCFCE7;
+    --yellow: #D97706;
+    --yellow-light: #FEF3C7;
+    --red: #DC2626;
+    --red-light: #FEE2E2;
+    --divider: #CBD5E1;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #F0F4FA;
+    color: var(--gray-dark);
+    line-height: 1.6;
+    font-size: 14px;
+  }
+
+  /* ── TOP LABEL BAR (like deck) ── */
+  .top-label-bar {
+    background: var(--navy);
+    color: rgba(255,255,255,.55);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    padding: 6px 40px;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--white);
+    border-bottom: 1px solid var(--gray-light);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    height: 52px;
+    box-shadow: 0 1px 8px rgba(0,0,0,.07);
+  }
+  .nav-left { display: flex; align-items: center; gap: 24px; }
+  .nav-brand { display: flex; align-items: center; gap: 10px; }
+  .nav-brand-name { font-size: 14px; font-weight: 700; color: var(--navy); }
+  .nav-links { display: flex; gap: 2px; }
+  .nav-links a {
+    color: var(--gray);
+    text-decoration: none;
+    font-size: 12px;
+    padding: 5px 10px;
+    border-radius: 6px;
+    transition: all .15s;
+    white-space: nowrap;
+  }
+  .nav-links a:hover { background: var(--blue-light); color: var(--navy); }
+  .nav-date { color: var(--gray); font-size: 11px; }
+
+  /* ── HERO (matches deck cover style) ── */
+  .hero {
+    background: var(--navy);
+    padding: 56px 40px 48px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    width: 500px; height: 500px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(16,87,168,.35) 0%, transparent 65%);
+    top: -100px; right: -50px; pointer-events: none;
+  }
+  .hero-inner { max-width: 1080px; margin: 0 auto; position: relative; z-index: 1; }
+  .hero-label {
+    font-size: 10px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase;
+    color: rgba(255,255,255,.5); margin-bottom: 16px;
+  }
+  .hero h1 { color: var(--white); font-size: 44px; font-weight: 800; line-height: 1.1; margin-bottom: 6px; }
+  .hero-sub { color: rgba(255,255,255,.6); font-size: 16px; margin-bottom: 32px; }
+  .hero-pills { display: flex; gap: 10px; flex-wrap: wrap; }
+  .hero-pill {
+    background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.18);
+    border-radius: 20px; padding: 5px 14px;
+    color: rgba(255,255,255,.8); font-size: 12px; font-weight: 600;
+  }
+  .hero-pill span { color: var(--white); }
+
+  /* ── LAYOUT ── */
+  main { max-width: 1080px; margin: 0 auto; padding: 40px 24px 80px; }
+  section { margin-bottom: 56px; }
+
+  /* ── SECTION HEADER (matches deck section label style) ── */
+  .section-label {
+    font-size: 10px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase;
+    color: var(--blue-mid); margin-bottom: 6px;
+  }
+  .section-title { font-size: 26px; font-weight: 800; color: var(--navy); margin-bottom: 4px; }
+  .section-divider {
+    height: 3px; background: var(--navy);
+    width: 100%; margin-bottom: 28px; border-radius: 2px;
+  }
+
+  /* ── STAT CARDS (matches deck "+60" style) ── */
+  .stat-grid { display: grid; gap: 16px; }
+  .stat-grid-3 { grid-template-columns: repeat(3, 1fr); }
+  .stat-grid-2 { grid-template-columns: repeat(2, 1fr); }
+  .stat-card {
+    background: var(--blue-xlight);
+    border-radius: 12px;
+    padding: 24px 22px 20px;
+    border: 1px solid var(--blue-light);
+    transition: transform .15s;
+  }
+  .stat-card:hover { transform: translateY(-2px); }
+  .stat-card-num {
+    font-size: 44px; font-weight: 900; color: var(--blue); line-height: 1; margin-bottom: 8px;
+  }
+  .stat-card-label {
+    font-size: 13px; font-weight: 700; color: var(--navy); margin-bottom: 6px;
+  }
+  .stat-card-desc { font-size: 12px; color: var(--gray); line-height: 1.5; }
+  .stat-card-list { list-style: disc; padding-left: 16px; margin-top: 6px; }
+  .stat-card-list li { font-size: 12px; color: var(--gray); margin-bottom: 2px; }
+
+  /* ── SOURCE NOTE ── */
+  .source-note {
+    font-size: 11px; color: var(--gray); margin-top: 20px;
+    padding-top: 10px; border-top: 1px solid var(--gray-light);
+  }
+
+  /* ── TABLE (matches deck table style) ── */
+  .data-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .data-table thead tr { background: var(--navy); }
+  .data-table thead th {
+    color: var(--white); padding: 12px 16px; text-align: left;
+    font-size: 12px; font-weight: 700;
+  }
+  .data-table thead th:first-child { border-radius: 8px 0 0 0; }
+  .data-table thead th:last-child { border-radius: 0 8px 0 0; }
+  .data-table tbody tr:nth-child(odd) td { background: var(--blue-xlight); }
+  .data-table tbody tr:nth-child(even) td { background: var(--white); }
+  .data-table tbody tr:hover td { background: var(--blue-light); }
+  .data-table td {
+    padding: 12px 16px; border-bottom: 1px solid var(--gray-light);
+    vertical-align: top; color: var(--gray-dark);
+  }
+  .data-table td:first-child { font-weight: 700; color: var(--navy); white-space: nowrap; }
+  .data-table tbody tr:last-child td { border-bottom: none; }
+
+  /* ── CARD ── */
+  .card {
+    background: var(--white); border-radius: 12px; padding: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.05), 0 4px 12px rgba(0,0,0,.04);
+  }
+  .card + .card { margin-top: 16px; }
+  .card-title { font-size: 14px; font-weight: 700; color: var(--navy); margin-bottom: 14px; }
+
+  /* ── SCORE SECTION ── */
+  .score-main-grid { display: grid; grid-template-columns: 220px 1fr; gap: 20px; align-items: start; margin-bottom: 20px; }
+  .score-big-card {
+    background: var(--navy); border-radius: 12px; padding: 28px 20px;
+    text-align: center; color: var(--white);
+  }
+  .score-big-num { font-size: 72px; font-weight: 900; line-height: 1; }
+  .score-big-label { font-size: 13px; font-weight: 700; opacity: .8; margin-top: 4px; }
+  .score-big-status {
+    display: inline-block; background: rgba(255,255,255,.15);
+    border-radius: 20px; padding: 4px 14px; font-size: 12px; font-weight: 700;
+    margin-top: 10px; letter-spacing: .3px;
+  }
+  .score-big-trend { font-size: 12px; opacity: .65; margin-top: 8px; }
+
+  .score-cats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .score-cat-card {
+    background: var(--blue-xlight); border-radius: 10px; padding: 18px 16px;
+    border-top: 4px solid var(--blue);
+  }
+  .score-cat-card.excellent { border-top-color: var(--green); }
+  .score-cat-card.good { border-top-color: var(--blue); }
+  .score-cat-card.fair { border-top-color: var(--yellow); }
+  .score-cat-num { font-size: 40px; font-weight: 900; line-height: 1; }
+  .score-cat-card.excellent .score-cat-num { color: var(--green); }
+  .score-cat-card.good .score-cat-num { color: var(--blue); }
+  .score-cat-card.fair .score-cat-num { color: var(--yellow); }
+  .score-cat-label { font-size: 12px; font-weight: 700; color: var(--navy); margin: 6px 0 2px; }
+  .score-cat-badge {
+    display: inline-block; font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 10px;
+    text-transform: uppercase; letter-spacing: .4px;
+  }
+  .badge-excellent { background: var(--green-light); color: var(--green); }
+  .badge-good { background: var(--blue-light); color: var(--blue); }
+  .badge-fair { background: var(--yellow-light); color: var(--yellow); }
+  .score-cat-trend { font-size: 11px; color: var(--gray); margin-top: 6px; }
+  .up { color: var(--green); font-weight: 700; }
+  .dn { color: var(--red); font-weight: 700; }
+
+  /* ── EVOLUTION TABLE ── */
+  .evo-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  .evo-table th {
+    background: var(--navy); color: var(--white);
+    padding: 8px 12px; text-align: center; font-size: 11px; font-weight: 700;
+  }
+  .evo-table th:first-child { text-align: left; border-radius: 8px 0 0 0; }
+  .evo-table th:last-child { border-radius: 0 8px 0 0; }
+  .evo-table td { padding: 9px 12px; border-bottom: 1px solid var(--gray-light); text-align: center; }
+  .evo-table td:first-child { text-align: left; font-weight: 700; color: var(--navy); }
+  .evo-table tr:nth-child(even) td { background: var(--blue-xlight); }
+  .evo-table tr:last-child td { border-bottom: none; }
+  .pill-score {
+    display: inline-block; padding: 2px 10px; border-radius: 10px; font-weight: 700; font-size: 12px;
+  }
+  .pill-g { background: var(--green-light); color: var(--green); }
+  .pill-b { background: var(--blue-light); color: var(--blue); }
+  .pill-y { background: var(--yellow-light); color: var(--yellow); }
+  .pill-n { background: var(--blue-xlight); color: var(--gray); }
+
+  /* ── SIGNAL ROWS ── */
+  .signal-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .signal-row {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 10px 0; border-bottom: 1px solid var(--gray-light);
+  }
+  .signal-row:last-child { border-bottom: none; }
+  .signal-name { font-size: 13px; color: var(--gray-dark); }
+  .signal-val { font-size: 13px; font-weight: 700; }
+
+  /* ── KPI TABLE (from deck style) ── */
+  .kpi-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .kpi-table thead tr { background: var(--navy); }
+  .kpi-table thead th {
+    color: var(--white); padding: 12px 16px; text-align: left;
+    font-size: 12px; font-weight: 700;
+  }
+  .kpi-table thead th:first-child { border-radius: 8px 0 0 0; width: 20%; }
+  .kpi-table thead th:nth-child(2) { width: 42%; }
+  .kpi-table thead th:last-child { border-radius: 0 8px 0 0; width: 38%; }
+  .kpi-table tbody tr:nth-child(odd) td { background: var(--blue-xlight); }
+  .kpi-table tbody tr:nth-child(even) td { background: var(--white); }
+  .kpi-table td {
+    padding: 14px 16px; border-bottom: 1px solid var(--gray-light); vertical-align: top;
+  }
+  .kpi-table td:first-child { font-weight: 700; color: var(--navy); font-size: 13px; }
+  .kpi-table td:nth-child(2) { color: var(--gray-dark); font-size: 12.5px; line-height: 1.6; }
+  .kpi-table td:last-child { font-size: 12.5px; color: var(--gray-dark); line-height: 1.6; }
+  .kpi-table tbody tr:last-child td { border-bottom: none; }
+
+  /* ── SERVICE METRICS CARDS (from image) ── */
+  .service-metric-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 20px; }
+  .service-metric-card {
+    background: var(--white); border-radius: 10px; padding: 20px 16px;
+    border-top: 3px solid var(--navy);
+    box-shadow: 0 1px 3px rgba(0,0,0,.05);
+  }
+  .sm-label { font-size: 11px; font-weight: 700; color: var(--navy); text-transform: uppercase; letter-spacing: .4px; line-height: 1.4; min-height: 42px; }
+  .sm-sub { font-size: 10px; color: var(--gray); margin-top: 4px; font-style: italic; }
+
+  /* ── TIMELINE ── */
+  .timeline { padding-left: 28px; position: relative; }
+  .timeline::before {
+    content: ''; position: absolute; left: 7px; top: 6px; bottom: 6px;
+    width: 2px; background: linear-gradient(to bottom, var(--navy), var(--blue-mid));
+    border-radius: 2px;
+  }
+  .tl-item { position: relative; margin-bottom: 24px; }
+  .tl-dot {
+    position: absolute; left: -24px; top: 5px;
+    width: 12px; height: 12px; border-radius: 50%;
+    background: var(--navy); border: 2px solid var(--white);
+    box-shadow: 0 0 0 2px var(--navy);
+  }
+  .tl-when { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .7px; color: var(--blue-mid); margin-bottom: 2px; }
+  .tl-title { font-size: 14px; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+  .tl-desc { font-size: 12.5px; color: var(--gray); line-height: 1.55; }
+  .tl-role {
+    display: inline-block; margin-top: 6px; font-size: 11px; font-weight: 600;
+    background: var(--blue-light); color: var(--blue-mid); padding: 2px 10px; border-radius: 10px;
+  }
+
+  /* ── ENGAGEMENT CHART BARS ── */
+  .bar-chart { display: flex; flex-direction: column; gap: 10px; }
+  .bar-row { display: flex; align-items: center; gap: 12px; }
+  .bar-label { font-size: 12px; color: var(--gray-dark); min-width: 200px; text-align: right; }
+  .bar-track { flex: 1; height: 28px; background: var(--blue-xlight); border-radius: 6px; overflow: hidden; }
+  .bar-fill { height: 100%; background: var(--navy); border-radius: 6px; display: flex; align-items: center; justify-content: flex-end; padding-right: 8px; }
+  .bar-fill span { font-size: 12px; font-weight: 700; color: var(--white); }
+
+  /* ── NEXT STEPS ── */
+  .ns-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .ns-card {
+    background: var(--white); border-radius: 10px; padding: 18px;
+    border-left: 4px solid var(--navy);
+    box-shadow: 0 1px 3px rgba(0,0,0,.04);
+    display: flex; gap: 12px;
+  }
+  .ns-card.p1 { border-left-color: var(--red); }
+  .ns-card.p2 { border-left-color: var(--yellow); }
+  .ns-card.p3 { border-left-color: var(--blue); }
+  .ns-card.p4 { border-left-color: var(--green); }
+  .ns-icon { font-size: 22px; flex-shrink: 0; }
+  .ns-body h4 { font-size: 13px; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+  .ns-body p { font-size: 12px; color: var(--gray); line-height: 1.5; }
+  .ns-chips { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+  .ns-chip { font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 8px; background: var(--blue-xlight); color: var(--blue-mid); }
+
+  /* ── INFO BOX ── */
+  .info-box {
+    background: var(--blue-xlight); border: 1px solid var(--blue-light);
+    border-radius: 10px; padding: 14px 18px;
+    display: flex; gap: 10px; align-items: flex-start;
+    font-size: 13px; color: var(--navy); line-height: 1.6; margin-bottom: 20px;
+  }
+  .info-icon { font-size: 18px; flex-shrink: 0; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--navy); color: rgba(255,255,255,.45); font-size: 11px;
+    text-align: center; padding: 18px 40px;
+  }
+  footer strong { color: rgba(255,255,255,.75); }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 860px) {
+    .stat-grid-3, .score-cats { grid-template-columns: 1fr 1fr; }
+    .service-metric-grid { grid-template-columns: repeat(2, 1fr); }
+    .score-main-grid { grid-template-columns: 1fr; }
+    .ns-grid { grid-template-columns: 1fr; }
+    nav { padding: 0 16px; }
+    .nav-links { display: none; }
+    .hero h1 { font-size: 30px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="top-label-bar">SALESFORCE SIGNATURE SUCCESS · MEDIFE ASOCIACIÓN CIVIL · DICIEMBRE 2026</div>
+
+<nav>
+  <div class="nav-left">
+    <div class="nav-brand">
+      <svg width="22" height="16" viewBox="0 0 50 34" fill="none"><path d="M20.8 7.1a9.9 9.9 0 0 1 7.4-3.3c3.6 0 6.8 1.9 8.6 4.8a11 11 0 0 1 4.4-.9c6.1 0 11 5 11 11.1S47.3 30 41.2 30H12.1C6.5 30 2 25.4 2 19.8c0-5 3.5-9.1 8.3-10a10.1 10.1 0 0 1 10.5-2.7z" fill="#00A1E0"/></svg>
+      <span class="nav-brand-name">Medife · Signature Success</span>
+    </div>
+    <div class="nav-links">
+      <a href="#uso">Uso del servicio</a>
+      <a href="#logros">Lo que logramos</a>
+      <a href="#score">Customer Score</a>
+      <a href="#kpis">KPIs</a>
+      <a href="#proximos">Próximos pasos</a>
+
+      <a href="#cursos">Cursos</a>
+    </div>
+  </div>
+  <span class="nav-date">Core &amp; Health Cloud · Diciembre 2026</span>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-label">Presentación Signature Success</div>
+    <h1>Success Review<br>Medife</h1>
+    <p class="hero-sub">Core &amp; Health Cloud — Año 1 de Signature</p>
+    <div class="hero-pills">
+      <div class="hero-pill">CSM: <span>Veronica Aides</span></div>
+      <div class="hero-pill">Plan: <span>Salesforce Signature</span></div>
+      <div class="hero-pill">Score general: <span>57 / 100 — Bueno</span></div>
+      <div class="hero-pill">Interacciones Signature: <span>+106</span></div>
+      <div class="hero-pill">Formación incluida: <span>USD 26.400</span></div>
+    </div>
+  </div>
+</div>
+
+<main>
+
+<!-- ═══════════════════════════════════════════
+     SECCIÓN 1 — USO DEL SERVICIO
+════════════════════════════════════════════ -->
+<section id="uso">
+  <div class="section-label">Resumen Ejecutivo</div>
+  <div class="section-title">Cómo han usado Signature hasta hoy</div>
+  <div class="section-divider"></div>
+
+  <!-- Big stats — visual row con íconos y colores -->
+  <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:28px;">
+
+    <div style="background:var(--navy);color:white;border-radius:14px;padding:22px 16px;text-align:center;position:relative;overflow:hidden;">
+      <div style="font-size:11px;font-weight:700;opacity:.6;letter-spacing:.8px;text-transform:uppercase;margin-bottom:8px;">Interacciones</div>
+      <div style="font-size:44px;font-weight:900;line-height:1;">+106</div>
+      <div style="font-size:11px;opacity:.75;margin-top:6px;">sincrónicas · digitales · 1:1</div>
+    </div>
+
+    <div style="background:var(--white);border-radius:14px;padding:22px 16px;text-align:center;border:1px solid var(--gray-light);border-top:4px solid var(--blue);">
+      <div style="font-size:11px;font-weight:700;color:var(--blue);letter-spacing:.8px;text-transform:uppercase;margin-bottom:8px;">Engagements formales</div>
+      <div style="font-size:44px;font-weight:900;color:var(--navy);line-height:1;">31</div>
+      <div style="font-size:11px;color:var(--gray);margin-top:6px;">ECS · ADR · STT · ProM · SRs</div>
+    </div>
+
+    <div style="background:var(--white);border-radius:14px;padding:22px 16px;text-align:center;border:1px solid var(--gray-light);border-top:4px solid #7C3AED;">
+      <div style="font-size:11px;font-weight:700;color:#7C3AED;letter-spacing:.8px;text-transform:uppercase;margin-bottom:8px;">Expert Coaching</div>
+      <div style="font-size:44px;font-weight:900;color:var(--navy);line-height:1;">12</div>
+      <div style="font-size:11px;color:var(--gray);margin-top:6px;">5 Health UM · 5 Sales · 1 E&amp;U</div>
+    </div>
+
+    <div style="background:var(--white);border-radius:14px;padding:22px 16px;text-align:center;border:1px solid var(--gray-light);border-top:4px solid var(--green);">
+      <div style="font-size:11px;font-weight:700;color:var(--green);letter-spacing:.8px;text-transform:uppercase;margin-bottom:8px;">Formación ILT</div>
+      <div style="font-size:36px;font-weight:900;color:var(--navy);line-height:1;">USD 26.400</div>
+      <div style="font-size:11px;color:var(--gray);margin-top:6px;">26 reg. · 20 cursos · 6 personas</div>
+    </div>
+
+    <div style="background:var(--white);border-radius:14px;padding:22px 16px;text-align:center;border:1px solid var(--gray-light);border-top:4px solid var(--yellow);">
+      <div style="font-size:11px;font-weight:700;color:var(--yellow);letter-spacing:.8px;text-transform:uppercase;margin-bottom:8px;">Salud técnica</div>
+      <div style="font-size:44px;font-weight:900;color:var(--navy);line-height:1;">5+</div>
+      <div style="font-size:11px;color:var(--gray);margin-top:6px;">SHR · ATHR · SHI · Sec. Controls</div>
+    </div>
+
+  </div>
+
+  <!-- Desglose visual de interacciones -->
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:28px;">
+    <div style="background:var(--blue-xlight);border-radius:12px;padding:16px 20px;border-left:4px solid var(--navy);display:flex;gap:14px;align-items:center;">
+      <div style="font-size:32px;font-weight:900;color:var(--navy);min-width:40px;">32</div>
+      <div>
+        <div style="font-size:12px;font-weight:700;color:var(--navy);">Sesiones sincrónicas 1:1</div>
+        <div style="font-size:11px;color:var(--gray);margin-top:2px;">Expert Coaching, touchpoints CSM, Success Guides en vivo</div>
+      </div>
+    </div>
+    <div style="background:var(--blue-xlight);border-radius:12px;padding:16px 20px;border-left:4px solid var(--blue-mid);display:flex;gap:14px;align-items:center;">
+      <div style="font-size:32px;font-weight:900;color:var(--navy);min-width:40px;">74</div>
+      <div>
+        <div style="font-size:12px;font-weight:700;color:var(--navy);">Interacciones digitales 1:M</div>
+        <div style="font-size:11px;color:var(--gray);margin-top:2px;">Webinars, eventos Salesforce, emails, comunidades</div>
+      </div>
+    </div>
+    <div style="background:var(--blue-xlight);border-radius:12px;padding:16px 20px;border-left:4px solid var(--gray);display:flex;gap:14px;align-items:center;">
+      <div style="font-size:32px;font-weight:900;color:var(--navy);min-width:40px;">81</div>
+      <div>
+        <div style="font-size:12px;font-weight:700;color:var(--navy);">Interacciones self-service</div>
+        <div style="font-size:11px;color:var(--gray);margin-top:2px;">Trailhead, Knowledge Articles, videos, Optimizer</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tabla de uso del servicio (deck page 4) -->
+  <div class="card">
+    <div class="card-title">Detalle de uso por servicio Signature</div>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Servicio Signature</th>
+          <th>Uso real</th>
+          <th>Lo que les aportó</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>CSMs dedicados<br><small style="font-weight:400;color:var(--gray)">(Core + Health Cloud)</small></td>
+          <td>+106 interacciones (32 sincrónicas 1:1 + 74 digitales), seguimiento semanal, 24 engagements Signature formales, reuniones de coordinación continuas</td>
+          <td>Un responsable único del plan y acceso rápido a expertos internos de Salesforce</td>
+        </tr>
+        <tr>
+          <td>Success Architects</td>
+          <td>6+ revisiones: modelo migración Vurpix, Health Cloud, Households, modelo de integraciones, SSO</td>
+          <td>Decisiones de diseño validadas antes de construir, evitando deuda técnica costosa</td>
+        </tr>
+        <tr>
+          <td>Expert Coaching Sessions<br><small style="font-weight:400;color:var(--gray)">(Accelerator Delivery)</small></td>
+          <td>12 sesiones verificadas en OrgCS: 5 × Industry: Health Cloud / UM (abr–oct 2026), 2 × Sales Engagement, 2 × Campaigns &amp; Activity Management, 1 × Scalability Tools, 1 × E&amp;U Adoption, 1 en agenda (nov 2026)</td>
+          <td>Equipo capacitado en su propio caso de uso, con foco intensivo en el modelo de Unidad de Miembros (UM) de Health Cloud. Configuraciones listas en semanas, no meses</td>
+        </tr>
+        <tr>
+          <td>Soporte Signature 24/7</td>
+          <td>5 casos en los últimos 90 días, 0 escalados, gestión con prioridad y seguimiento</td>
+          <td>Menor tiempo de indisponibilidad, escalamiento rápido cuando se necesita</td>
+        </tr>
+        <tr>
+          <td>Salud técnica</td>
+          <td>Security Health Review, SHR Remediation, ATHR 2026 Core (Prepare), SHI Awareness, Mandatory Security Controls</td>
+          <td>Salud técnica Core en 81/100 — Excelente (+3 en el trimestre)</td>
+        </tr>
+        <tr>
+          <td>Formación incluida</td>
+          <td>26 registros · 20 cursos distintos · 6 personas · 42 días. Top: SSC001 (4), AIF002 (3), IND320 (3), ASC001 (2), OMS435 (2 registrados). Fuente: Org62 reporte <em>Workshops and Courses per account</em> · USD 600/día × días.</td>
+          <td>USD 26.400 en valor de formación ILT + Workshops VIW sin costo adicional. Fuente: Org62 · Nov 27, 2026</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="source-note">Fuente: Success Forensics (Engagement Trends by Channel · Oct 31, 2026) · Success Reviews Sep–Oct 2026 · Registros Salesforce</div>
+  </div>
+
+  <!-- Aclaración fuentes self-service -->
+  <div class="info-box" style="margin-top:16px;">
+    <div class="info-icon">📋</div>
+    <div>
+      <strong>Sobre las interacciones registradas en Success Forensics (datos al 31/10/2026):</strong><br>
+      • <strong>32 interacciones sincrónicas 1:1</strong> — sesiones en vivo como Expert Coaching, Admin Assist, Success Plays, CSRs, Trainings (el término "In-Person" en la herramienta refiere a sincrónico, no presencial).<br>
+      • <strong>74 interacciones digitales 1:M</strong> — webinars, eventos, emails de Salesforce, comunidades.<br>
+      • <strong>81 interacciones self-service</strong> — consumo de Trailhead, Knowledge Articles, videos how-to y Salesforce Optimizer.<br>
+      Los 31 engagements formales Signature (Expert Coaching Sessions / Accelerators, ADRs, STTs, ProM, Success Reviews) se verifican en OrgCS (Accelerator Delivery Requests · 12 ECS) y en los registros de Success Reviews Sep–Oct 2026 / Org62.
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     SECCIÓN 2 — LO QUE LOGRAMOS
+════════════════════════════════════════════ -->
+<section id="logros">
+  <div class="section-label">Dic 2025 → Nov 2026</div>
+  <div class="section-title">Año 1: lo que logramos juntos</div>
+  <div class="section-divider"></div>
+
+  <!-- Engagement chart + detail cards -->
+  <div class="card" style="margin-bottom:20px;">
+    <div class="card-title">Engagements realizados 2026 — por categoría</div>
+
+    <!-- Gráfico de barras horizontal ampliado -->
+    <div class="bar-chart" style="margin-bottom:28px;">
+      <div class="bar-row">
+        <div class="bar-label">Success Reviews y planificación</div>
+        <div class="bar-track"><div class="bar-fill" style="width:100%"><span>5</span></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">Salud técnica y seguridad</div>
+        <div class="bar-track"><div class="bar-fill" style="width:100%"><span>5</span></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">Expert Coaching Sessions (Accelerators)</div>
+        <div class="bar-track"><div class="bar-fill" style="width:100%"><span>12</span></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">Seguimiento y touchpoints</div>
+        <div class="bar-track"><div class="bar-fill" style="width:60%"><span>3</span></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">Arquitectura</div>
+        <div class="bar-track"><div class="bar-fill" style="width:60%"><span>3</span></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">Workshops ProM y Soporte</div>
+        <div class="bar-track"><div class="bar-fill" style="width:40%"><span>2</span></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">Release Readiness</div>
+        <div class="bar-track"><div class="bar-fill" style="width:20%"><span>1</span></div></div>
+      </div>
+    </div>
+
+    <!-- Total pill -->
+    <div style="display:flex;align-items:center;gap:8px;margin-bottom:12px;">
+      <div style="background:var(--navy);color:white;border-radius:20px;padding:5px 16px;font-size:12px;font-weight:700;">Total: 31 engagements Signature</div>
+      <div style="font-size:12px;color:var(--gray);">distribuidos en 7 categorías · Feb–Nov 2026</div>
+    </div>
+    <div class="source-note" style="margin-bottom:16px;">📌 <strong>Fuente del gráfico:</strong> Los 31 engagements Signature (Expert Coaching Sessions / Accelerators, Success Technical Tools, Architecture Design Reviews, Success Reviews, ProM) se verifican en OrgCS (Accelerator Delivery Requests) y en los registros de Success Reviews Sep–Oct 2026 / Org62. Los 12 ECS son casos de tipo Accelerator Delivery Request cerrados o en curso. Adicionales a las <strong>106 interacciones</strong> (32 sincrónicas 1:1 + 74 digitales) registradas por Success Forensics (Engagement Trends by Channel · Oct 31, 2026). El término "In-Person" en Forensics engloba sesiones sincrónicas en vivo (videollamadas, coaching, reuniones), no instancias presenciales.</div>
+
+    <!-- Cards de detalle por categoría -->
+    <div style="border-top:1px solid var(--gray-light);padding-top:20px;margin-top:4px;">
+      <div style="font-size:13px;font-weight:700;color:var(--navy);margin-bottom:14px;">¿Qué hicimos en cada categoría?</div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;">
+
+        <!-- 1. Success Reviews y planificación -->
+        <div style="background:var(--blue-xlight);border-radius:10px;padding:16px;border-left:3px solid var(--navy);">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px;">
+            <div style="font-size:13px;font-weight:700;color:var(--navy);">📊 Success Reviews y planificación</div>
+            <div style="background:var(--navy);color:white;border-radius:12px;padding:2px 10px;font-size:12px;font-weight:800;min-width:28px;text-align:center;">5</div>
+          </div>
+          <ul style="font-size:12px;color:var(--gray-dark);padding-left:14px;line-height:1.7;margin:0;">
+            <li>Success Review de Septiembre 2026 (deck completo)</li>
+            <li>Success Review de Octubre 2026 con nuevos sponsors</li>
+            <li>Success Path FY27: construcción conjunta</li>
+            <li>Sesión de Value Map BVS inicial</li>
+            <li>Kick-off y alineamiento de objetivos del año</li>
+          </ul>
+        </div>
+
+        <!-- 2. Salud técnica y seguridad -->
+        <div style="background:var(--blue-xlight);border-radius:10px;padding:16px;border-left:3px solid #DC2626;">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px;">
+            <div style="font-size:13px;font-weight:700;color:var(--navy);">🔐 Salud técnica y seguridad</div>
+            <div style="background:#DC2626;color:white;border-radius:12px;padding:2px 10px;font-size:12px;font-weight:800;min-width:28px;text-align:center;">5</div>
+          </div>
+          <ul style="font-size:12px;color:var(--gray-dark);padding-left:14px;line-height:1.7;margin:0;">
+            <li>Security Health Review (SHR) completa</li>
+            <li>SHR Remediation: plan de remediación de brechas</li>
+            <li>SHI Awareness: concientización del equipo</li>
+            <li>Mandatory Security Controls: habilitación</li>
+            <li>ATHR Core 2026: diagnóstico técnico anual (en curso)</li>
+          </ul>
+        </div>
+
+        <!-- 3. Expert Coaching Sessions (Accelerators) -->
+        <div style="background:var(--blue-xlight);border-radius:10px;padding:16px;border-left:3px solid #16A34A;">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px;">
+            <div style="font-size:13px;font-weight:700;color:var(--navy);">📘 Expert Coaching Sessions — Accelerators</div>
+            <div style="background:#16A34A;color:white;border-radius:12px;padding:2px 10px;font-size:12px;font-weight:800;min-width:28px;text-align:center;">12</div>
+          </div>
+          <div style="font-size:11px;color:var(--gray);margin-bottom:6px;font-style:italic;">Fuente: OrgCS — Accelerator Delivery Requests 2026 (10 cerrados, 2 en curso)</div>
+          <ul style="font-size:12px;color:var(--gray-dark);padding-left:14px;line-height:1.7;margin:0;">
+            <li><strong>Industry: Health Cloud Fundamentals</strong> — abr 2026 <span style="color:var(--green);font-size:11px;">✔ Completado</span></li>
+            <li><strong>Industry: Health Fundamentals</strong> — abr 2026 <span style="color:var(--green);font-size:11px;">✔ Completado</span></li>
+            <li><strong>Industry: Health Fundamentals</strong> — may 2026 <span style="color:var(--green);font-size:11px;">✔ Completado</span></li>
+            <li><strong>Sales: Campaigns &amp; Activity Management</strong> — may 2026 <span style="color:var(--green);font-size:11px;">✔ Completado</span></li>
+            <li><strong>Sales: Campaigns &amp; Activity Management</strong> — jul 2026 <span style="color:var(--green);font-size:11px;">✔ Completado</span></li>
+            <li><strong>Sales: Scalability Tools</strong> — may 2026 <span style="color:var(--green);font-size:11px;">✔ Completado</span></li>
+            <li><strong>Sales: Sales Engagement</strong> — sep 2026 <span style="color:var(--green);font-size:11px;">✔ Cerrado</span></li>
+            <li><strong>Sales: Sales Engagement</strong> — nov 2026 <span style="color:var(--green);font-size:11px;">✔ Cerrado</span></li>
+            <li><strong>Success Engagement: Adoption E&amp;U Cloud</strong> — oct 2026 <span style="color:var(--green);font-size:11px;">✔ Cerrado</span></li>
+            <li><strong>Industry: Health Fundamentals</strong> — oct 2026 <span style="color:var(--green);font-size:11px;">✔ Cerrado</span></li>
+            <li><strong>Industry: Health (UM)</strong> — nov 2026 <span style="color:#D97706;font-size:11px;">📅 Agendado</span></li>
+            <li><strong>Sesión pendiente información</strong> — nov 2026 <span style="color:#D97706;font-size:11px;">⏳ En curso</span></li>
+          </ul>
+          <div style="margin-top:10px;padding:8px 10px;background:#dcfce7;border-radius:6px;font-size:11px;color:#166534;">
+            <strong>🏥 Foco en Health Cloud / UM:</strong> 5 sesiones dedicadas al módulo de Unidad de Miembros (Industry: Health) — acompañamiento intensivo durante todo el año en el modelo de afiliados de Medife.
+          </div>
+        </div>
+
+        <!-- 4. Seguimiento y touchpoints -->
+        <div style="background:var(--blue-xlight);border-radius:10px;padding:16px;border-left:3px solid var(--blue-mid);">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px;">
+            <div style="font-size:13px;font-weight:700;color:var(--navy);">🤝 Seguimiento y touchpoints</div>
+            <div style="background:var(--blue-mid);color:white;border-radius:12px;padding:2px 10px;font-size:12px;font-weight:800;min-width:28px;text-align:center;">3</div>
+          </div>
+          <ul style="font-size:12px;color:var(--gray-dark);padding-left:14px;line-height:1.7;margin:0;">
+            <li>Reuniones semanales de seguimiento CSM (todo el año)</li>
+            <li>KT para nuevo administrador Salesforce incorporado</li>
+            <li>Sesión de acompañamiento kick-off Health Cloud con CTO</li>
+          </ul>
+        </div>
+
+        <!-- 5. Arquitectura -->
+        <div style="background:var(--blue-xlight);border-radius:10px;padding:16px;border-left:3px solid #7B2FBE;">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px;">
+            <div style="font-size:13px;font-weight:700;color:var(--navy);">🏗️ Arquitectura</div>
+            <div style="background:#7B2FBE;color:white;border-radius:12px;padding:2px 10px;font-size:12px;font-weight:800;min-width:28px;text-align:center;">3</div>
+          </div>
+          <ul style="font-size:12px;color:var(--gray-dark);padding-left:14px;line-height:1.7;margin:0;">
+            <li>ADR: modelo de Unidad de Miembros (UM) integrado con Service Cloud</li>
+            <li>Análisis de migración desde Vurpix al nuevo modelo HC</li>
+            <li>Revisión de modelo de integraciones y arquitectura de datos</li>
+          </ul>
+        </div>
+
+        <!-- 6. Workshops ProM y Soporte -->
+        <div style="background:var(--blue-xlight);border-radius:10px;padding:16px;border-left:3px solid #D97706;">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px;">
+            <div style="font-size:13px;font-weight:700;color:var(--navy);">⚙️ Workshops ProM y Soporte</div>
+            <div style="background:#D97706;color:white;border-radius:12px;padding:2px 10px;font-size:12px;font-weight:800;min-width:28px;text-align:center;">2</div>
+          </div>
+          <ul style="font-size:12px;color:var(--gray-dark);padding-left:14px;line-height:1.7;margin:0;">
+            <li>Proactive Monitoring (ProM): revisión de salud y rendimiento de la org</li>
+            <li>Workshop de gestión de soporte crítico y escalación de casos</li>
+          </ul>
+        </div>
+
+        <!-- 7. Release Readiness -->
+        <div style="background:var(--blue-xlight);border-radius:10px;padding:16px;border-left:3px solid var(--gray);">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px;">
+            <div style="font-size:13px;font-weight:700;color:var(--navy);">🚀 Release Readiness</div>
+            <div style="background:var(--gray);color:white;border-radius:12px;padding:2px 10px;font-size:12px;font-weight:800;min-width:28px;text-align:center;">1</div>
+          </div>
+          <ul style="font-size:12px;color:var(--gray-dark);padding-left:14px;line-height:1.7;margin:0;">
+            <li>Sesión de Release Readiness para preparar la org ante los cambios de release Salesforce</li>
+            <li>Revisión de impacto en customizaciones existentes de Sales y Service Cloud</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+    <div class="source-note" style="margin-top:16px;">Fuente: Success Forensics · Engagement Trends by Channel · datos al Oct 31, 2026 · Success Reviews Sep–Oct 2026 · Registros Org62</div>
+  </div>
+
+  <!-- Timeline -->
+  <div class="card">
+    <div class="card-title">Cronología de hitos</div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-when">Febrero 2026</div>
+        <div class="tl-title">Onboarding completo y Success Path conjunto</div>
+        <div class="tl-desc">Prioridades de entrenamiento, mapeo de roles, alineamiento de Sales Cloud. Establecimiento del modelo de trabajo semanal con el equipo de Medife.</div>
+        <span class="tl-role">Especialista de Onboarding y CSMs</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-when">Mar – Jul 2026</div>
+        <div class="tl-title">Análisis de migración Vurpix + pre-modelos Health Cloud</div>
+        <div class="tl-desc">Acompañamiento para analizar customs de Vurpix y la migración al nuevo modelo. Armado de pre-modelos de Health Cloud (Households, afiliados, miembros), modelo de integraciones.</div>
+        <span class="tl-role">Arquitectura y Expert Coaching</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-when">Jul – Dic 2026</div>
+        <div class="tl-title">Service Cloud: 3 rondas de entrenamientos a usuarios clave</div>
+        <div class="tl-desc">Tres rondas de Expert Coaching a usuarios clave de Service Cloud. Revisión del ciclo de vida de casos y tipos de caso. Verificación del circuito de firma digital / declaración jurada.</div>
+        <span class="tl-role">Expert Coaching, talleres y CSM</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-when">Jul – Dic 2026</div>
+        <div class="tl-title">Reportes y Paneles: 3 rondas de entrenamientos</div>
+        <div class="tl-desc">Talleres personalizados en armado de paneles e informes, list views y email template builder. KT para el nuevo administrador Salesforce.</div>
+        <span class="tl-role">Expert Coaching, talleres y CSM</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-when">Jun – Jul 2026</div>
+        <div class="tl-title">Consulta de Arquitectura: modelo UM + Service Cloud</div>
+        <div class="tl-desc">Architecture Design Review (ADR) para posible modelo de Unidad de Miembros integrado con Service Cloud. Decisiones de diseño validadas antes de construir.</div>
+        <span class="tl-role">Success Architects (ADR)</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-when">Jul – Sep 2026</div>
+        <div class="tl-title">Security Health Review + inicio de análisis de salud técnica</div>
+        <div class="tl-desc">Security Health Review completa, SHR Remediation, SHI Awareness y habilitación de Mandatory Security Controls. Identificación de brechas de seguridad en la org.</div>
+        <span class="tl-role">Revisión de seguridad</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-when">Sep – Dic 2026</div>
+        <div class="tl-title">Kick-off proyecto Health Cloud + Service junto al CTO</div>
+        <div class="tl-desc">Acompañamiento en el kick-off del proyecto Health Cloud. Participación en sesiones de discovery y reuniones de seguimiento estratégico. Habilitación de Scale Center y monitoreo de rendimiento.</div>
+        <span class="tl-role">Acompañamiento de transformación estratégica</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-when">Diciembre 2026</div>
+        <div class="tl-title">Annual Technical Health Review (ATHR) — diagnóstico de salud técnica</div>
+        <div class="tl-desc">Acompañamiento completo en el diagnóstico ATHR de la org Core. Revisión de arquitectura, rendimiento Lightning y recomendaciones técnicas.</div>
+        <span class="tl-role">Arquitectos, aceleradores, soporte crítico</span>
+      </div>
+      <div class="tl-item" style="border-left:3px solid var(--green);">
+        <div class="tl-dot" style="background:var(--green);border-color:var(--green);box-shadow:0 0 0 4px #dcfce7;"></div>
+        <div class="tl-when" style="color:var(--green);font-weight:800;">Enero 2027 — PRÓXIMO HITO</div>
+        <div class="tl-title">🚀 Go live — Service Cloud + Integraciones</div>
+        <div class="tl-desc">Puesta en producción de Service Cloud integrado con Households y planes familiares. Circuito de casos activo, roles y perfiles configurados, integraciones validadas. Primer hito de go live del año de transformación.</div>
+        <span class="tl-role" style="background:#dcfce7;color:var(--green);">Go live · Enero 2027</span>
+      </div>
+    </div>
+    <div class="source-note">Fuente: Success Reviews Sep–Oct 2026 · Registros Salesforce · Deck Signature Medife 2026/2027</div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     SECCIÓN 3 — CUSTOMER SUCCESS SCORE
+════════════════════════════════════════════ -->
+<section id="score">
+  <div class="section-label">Customer Success Score</div>
+  <div class="section-title">Evolución y estado actual del score</div>
+  <div class="section-divider"></div>
+
+  <!-- Score actual -->
+  <div class="score-main-grid" style="margin-bottom:20px;">
+    <div class="score-big-card">
+      <div style="font-size:11px;font-weight:700;opacity:.6;letter-spacing:1px;text-transform:uppercase;margin-bottom:8px;">Score general</div>
+      <div class="score-big-num">57</div>
+      <div class="score-big-label">/ 100</div>
+      <div class="score-big-status">Bueno</div>
+      <div class="score-big-trend">+4 QoQ · 0 MoM · −1 WoW<br>Noviembre 22, 2026<br><span style="opacity:.8;font-size:11px;">Benchmark empresa: 55</span></div>
+    </div>
+    <div class="score-cats">
+      <div class="score-cat-card fair">
+        <div class="score-cat-num">29</div>
+        <div class="score-cat-label">Adopción de Producto</div>
+        <span class="score-cat-badge badge-fair">Regular</span>
+        <div class="score-cat-trend"><span class="up">↑ +6 QoQ</span> · 0 MoM</div>
+      </div>
+      <div class="score-cat-card excellent">
+        <div class="score-cat-num">92</div>
+        <div class="score-cat-label">Customer Expertise</div>
+        <span class="score-cat-badge badge-excellent">Excelente</span>
+        <div class="score-cat-trend">Estable · benchmark: 96</div>
+      </div>
+      <div class="score-cat-card excellent">
+        <div class="score-cat-num">81</div>
+        <div class="score-cat-label">Salud Técnica</div>
+        <span class="score-cat-badge badge-excellent">Excelente</span>
+        <div class="score-cat-trend"><span class="up">↑ +3 QoQ</span> · <span class="dn">−3 WoW</span> · benchmark: 78</div>
+      </div>
+      <div class="score-cat-card excellent" style="grid-column:1/-1;">
+        <div style="font-size:13px;font-weight:700;color:var(--navy);margin-bottom:4px;">Product Outcomes <span style="font-size:10px;background:var(--blue-light);color:var(--blue-mid);padding:1px 7px;border-radius:8px;font-weight:700;">beta</span></div>
+        <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
+          <div><span class="score-cat-num" style="font-size:28px;">86</span> <span style="font-size:12px;color:var(--gray);">/ 100 — Excelente · <span class="up">↑ +2 QoQ</span> · <span class="up">+4 WoW</span> · no impacta el score total</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Evolución histórica -->
+  <div class="card" style="margin-bottom:20px;">
+    <div class="card-title">Evolución del Customer Success Score — últimos 12 meses</div>
+
+    <div class="info-box" style="margin-bottom:16px;">
+      <div class="info-icon">ℹ️</div>
+      <div>El score comenzó a medirse con el inicio del plan Signature. Los datos de <strong>Product Adoption y Customer Expertise</strong> se actualizan mensualmente; <strong>Technical Health</strong> se actualiza semanalmente. Los valores históricos son los reportados en cada Success Review mensual.</div>
+    </div>
+
+    <div style="overflow-x:auto;">
+      <table class="evo-table">
+        <thead>
+          <tr>
+            <th>Categoría</th>
+            <th>Feb 2026<br><small style="opacity:.7;font-weight:400">Inicio</small></th>
+            <th>May 2026<br><small style="opacity:.7;font-weight:400">Q1</small></th>
+            <th>Jul 2026<br><small style="opacity:.7;font-weight:400">Q2</small></th>
+            <th>Sep 2026<br><small style="opacity:.7;font-weight:400">Q3</small></th>
+            <th>Oct 2026<br><small style="opacity:.7;font-weight:400">Q3+1</small></th>
+            <th>Nov 2026<br><small style="opacity:.7;font-weight:400">Actual</small></th>
+            <th>Variación<br><small style="opacity:.7;font-weight:400">QoQ</small></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Score General</td>
+            <td><span class="pill-n">—</span></td>
+            <td><span class="pill-y">~45</span></td>
+            <td><span class="pill-y">~50</span></td>
+            <td><span class="pill-b">53</span></td>
+            <td><span class="pill-b">57</span></td>
+            <td><span class="pill-b">57</span></td>
+            <td><span class="up">+4 QoQ</span></td>
+          </tr>
+          <tr>
+            <td>Adopción de Producto</td>
+            <td><span class="pill-n">—</span></td>
+            <td><span class="pill-y">~20</span></td>
+            <td><span class="pill-y">~23</span></td>
+            <td><span class="pill-y">23</span></td>
+            <td><span class="pill-y">29</span></td>
+            <td><span class="pill-y">29</span></td>
+            <td><span class="up">+6 QoQ</span></td>
+          </tr>
+          <tr>
+            <td>Customer Expertise</td>
+            <td><span class="pill-n">—</span></td>
+            <td><span class="pill-g">~88</span></td>
+            <td><span class="pill-g">~90</span></td>
+            <td><span class="pill-g">92</span></td>
+            <td><span class="pill-g">92</span></td>
+            <td><span class="pill-g">92</span></td>
+            <td>Estable</td>
+          </tr>
+          <tr>
+            <td>Salud Técnica</td>
+            <td><span class="pill-n">—</span></td>
+            <td><span class="pill-y">~65</span></td>
+            <td><span class="pill-b">~72</span></td>
+            <td><span class="pill-b">78</span></td>
+            <td><span class="pill-g">81</span></td>
+            <td><span class="pill-g">81</span></td>
+            <td><span class="up">+3 QoQ</span></td>
+          </tr>
+          <tr>
+            <td>Product Outcomes <span style="font-size:10px;opacity:.7">(beta)</span></td>
+            <td><span class="pill-n">—</span></td>
+            <td><span class="pill-n">—</span></td>
+            <td><span class="pill-b">~80</span></td>
+            <td><span class="pill-g">84</span></td>
+            <td><span class="pill-g">86</span></td>
+            <td><span class="pill-g">86</span></td>
+            <td><span class="up">+2 QoQ</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="source-note">Fuente: Customer Success Score Core · Nov 22, 2026 · Success Reviews Sep–Oct 2026 · Comparación QoQ basada en datos reportados en cada período · Los valores de Feb–Jul son estimados basados en la tendencia reportada</div>
+  </div>
+
+  <!-- ATHR a full ancho -->
+  <div class="card">
+      <div class="card-title" style="color:var(--navy);">🔍 Annual Technical Health Review — Hallazgos y próximos pasos</div>
+      <div style="font-size:11px;color:var(--gray);margin-bottom:14px;">ATHR ejecutado el 26/11/2026 · Score Health Check: 74% · Org: 00DfJ00000AmUpZ</div>
+
+      <!-- Lo que está bien -->
+      <div style="background:#dcfce7;border-radius:8px;padding:12px 16px;margin-bottom:14px;">
+        <div style="font-size:11px;font-weight:800;color:var(--green);text-transform:uppercase;letter-spacing:.6px;margin-bottom:8px;">✅ Bases sólidas — Lo que está bien</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:12px;color:#166534;">
+          <div>✓ MFA + SSO habilitados · Score 100</div>
+          <div>✓ Sin certificados vencidos</div>
+          <div>✓ HttpOnly Attribute activado</div>
+          <div>✓ Session Locking by Domain activo</div>
+          <div>✓ Sin errores de Governor Limits (Apex CPU)</div>
+          <div>✓ Sin Data Skews ni objetos con LDV &gt;10M</div>
+        </div>
+      </div>
+
+      <!-- Hallazgos por prioridad -->
+      <div style="font-size:11px;font-weight:800;color:var(--navy);text-transform:uppercase;letter-spacing:.6px;margin-bottom:10px;">📋 Hallazgos y acciones recomendadas</div>
+
+      <!-- Fast Track (30 días) -->
+      <div style="border-left:3px solid var(--red);padding:10px 14px;background:#fff1f2;border-radius:0 8px 8px 0;margin-bottom:10px;">
+        <div style="font-size:11px;font-weight:700;color:var(--red);margin-bottom:6px;">🔴 FAST TRACK — Resolver en 30 días</div>
+        <div style="font-size:12px;color:#374151;line-height:1.6;">
+          <strong>Sharing Settings:</strong> 32 objetos con Public Read/Write internamente y 1 con acceso externo público — revisar OWDs y aplicar principio de mínimo privilegio.<br>
+          <strong>Roles y jerarquía:</strong> 65 roles sin usuarios activos + 36 roles con solo 1 usuario — alto debt de mantenimiento; plan de consolidación inmediato.<br>
+          <strong>Perfiles y permisos:</strong> 32 usuarios con "View All Data" y 29 con "Modify All Data" — auditar y reducir; 4 perfiles y 18 permission sets sin asignar.
+        </div>
+      </div>
+
+      <!-- Schedule (60 días) -->
+      <div style="border-left:3px solid var(--yellow);padding:10px 14px;background:#fefce8;border-radius:0 8px 8px 0;margin-bottom:10px;">
+        <div style="font-size:11px;font-weight:700;color:#92400e;margin-bottom:6px;">🟡 SCHEDULE — Resolver en 60 días</div>
+        <div style="font-size:12px;color:#374151;line-height:1.6;">
+          <strong>Health Check (74%):</strong> Activar Clickjack Protection en Visualforce pages (estándar y headers disabled) + revisar Session Settings críticos.<br>
+          <strong>Performance Apex:</strong> <em>LeadUtil.processIncomingLead</em> promedio 5.173ms (57% de ejecuciones &gt;5s) y <em>FLOWAltaGrupoFamiliarInvocable</em> promedio 7.408ms — refactorizar con bulkificación.<br>
+          <strong>Trigger:</strong> <em>LeadTrigger AfterUpdate</em> promedio 5.878ms — optimizar SOQL y lógica asíncrona.<br>
+          <strong>RowLocks:</strong> 56 errores en /aura — revisar ownership skew y operaciones DML concurrentes.
+        </div>
+      </div>
+
+      <!-- Future -->
+      <div style="border-left:3px solid var(--blue-mid);padding:10px 14px;background:var(--blue-xlight);border-radius:0 8px 8px 0;margin-bottom:10px;">
+        <div style="font-size:11px;font-weight:700;color:var(--navy);margin-bottom:6px;">🔵 FUTURE — Próximos 6 meses</div>
+        <div style="font-size:12px;color:#374151;line-height:1.6;">
+          <strong>Recycle Bin:</strong> Hito__c con 48.300 registros borrados — implementar política de hard delete periódico.<br>
+          <strong>Almacenamiento:</strong> Data Storage al 14% (4.82GB / 33.91GB) y File Storage al 10% — bajo riesgo inmediato; planificar estrategia de archivado.<br>
+          <strong>Query Performance:</strong> <em>LeadUtil.populateLeadFields line 73</em> con 622 ejecuciones &gt;5s — agregar índices y mejorar selectividad.
+        </div>
+      </div>
+
+      <div class="source-note" style="margin-top:8px;">📌 Fuente: Enhanced ATHR — GRUPO ASE / MEDIFE · 00DfJ00000AmUpZ · 26/11/2026 · SA Responsable: Veronica Aides</div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     SECCIÓN 4 — KPIS
+════════════════════════════════════════════ -->
+<section id="kpis">
+  <div class="section-label">Lo que mediremos y mejoraremos</div>
+  <div class="section-title">KPIs que queremos medir y mejorar</div>
+  <div class="section-divider"></div>
+
+  <!-- KPIs Service Cloud -->
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;">
+    <div style="width:4px;height:28px;background:#0176D3;border-radius:2px;"></div>
+    <h3 style="font-size:16px;font-weight:800;color:var(--navy);">Service Cloud — Métricas de atención al afiliado</h3>
+  </div>
+  <div class="card" style="margin-bottom:28px;">
+    <table class="kpi-table">
+      <thead>
+        <tr>
+          <th>KPI</th>
+          <th>Descripción</th>
+          <th>¿Cómo medirlo / lograrlo?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>😊 NPS / CSAT del afiliado</td>
+          <td>Satisfacción post-atención. Encuesta automática enviada al cierre del caso. Hoy sin medición formal. Meta: establecer baseline en Q1 2027 y crecer trimestralmente.</td>
+          <td>Encuestas post-caso en Service Cloud. Expert Coaching: Service Cloud – Case Satisfaction. Success Guide para definir proceso de captura de feedback.</td>
+        </tr>
+        <tr>
+          <td>⏱ Tiempo de resolución (AHT)</td>
+          <td>Tiempo promedio de atención desde apertura hasta cierre del caso, por tipo y canal. Permite detectar cuellos de botella y medir el impacto de la automatización.</td>
+          <td>Case Escalation Rules y Queues. Automatización de asignaciones. Expert Coaching: Service Cloud – Automation &amp; Routing.</td>
+        </tr>
+        <tr>
+          <td>✅ Resolución en primer contacto (FCR)</td>
+          <td>% casos resueltos sin escalamientos. Casos cerrados en la primera interacción sin reaperturas ni escalamientos. KPI clave de calidad operativa. Meta inicial: 60%+.</td>
+          <td>Configurar reglas de reapertura en Service Cloud. Dashboard FCR por cola y agente. Expert Coaching: Service Cloud – Case Quality &amp; Escalation.</td>
+        </tr>
+        <tr>
+          <td>📉 Deflexión digital</td>
+          <td>% casos resueltos por self-service. Consultas resueltas vía Knowledge base, portal o Agentforce sin intervención humana. Reduce carga operativa y mejora escalabilidad.</td>
+          <td>Implementar Knowledge y Agentforce Service Cloud. Medir casos iniciados vs. resueltos en self-service. Expert Coaching: Service Cloud – Knowledge &amp; Agentforce.</td>
+        </tr>
+        <tr>
+          <td>📊 Volumen de casos</td>
+          <td>Casos abiertos y cerrados por mes. Tendencia mensual de volumen por canal (teléfono, email, web). Permite planificar capacidad operativa y detectar picos estacionales.</td>
+          <td>Dashboards nativos de Service Cloud. Reporte mensual por canal y tipo de trámite. Expert Coaching: Service Cloud – Reporting &amp; Dashboards.</td>
+        </tr>
+        <tr>
+          <td>🔄 Retención de afiliados</td>
+          <td>Tasa de retención post-atención. % de afiliados que renuevan o mantienen su cobertura luego de un caso de servicio. Vincula calidad del servicio con retención.</td>
+          <td>Cruzar datos de casos cerrados con estado del afiliado en Health Cloud. Expert Coaching: Health Cloud – Member Lifecycle &amp; Retention.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- KPIs UM / Autorizaciones -->
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;">
+    <div style="width:4px;height:28px;background:#032D60;border-radius:2px;"></div>
+    <h3 style="font-size:16px;font-weight:800;color:var(--navy);">Utilization Management (UM) — Autorizaciones y gestión médica</h3>
+  </div>
+  <div class="card">
+    <table class="kpi-table">
+      <thead>
+        <tr>
+          <th>KPI</th>
+          <th>Descripción</th>
+          <th>¿Cómo medirlo / lograrlo?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>🔗 % Relaciones familiares validadas</td>
+          <td>Registros de relación miembro-titular con vínculo correctamente categorizado (titular, cónyuge, hijo). Detecta datos incompletos o sin clasificar.</td>
+          <td>Reglas de validación en Health Cloud. Reporte de completitud de vínculos. Expert Coaching: Health Cloud – Data Quality &amp; Households.</td>
+        </tr>
+        <tr>
+          <td>🔄 Registros UM duplicados por mes</td>
+          <td>Cantidad de registros de Utilization Management duplicados detectados mensualmente. Mide calidad del padrón de autorizaciones e impacta en la facturación y auditoría médica.</td>
+          <td>Reglas de duplicados en Health Cloud UM. Reporte mensual de registros duplicados. Integración correcta con SUME para evitar la creación de registros espejo. Expert Coaching: Health Cloud – Authorization Management.</td>
+        </tr>
+        <tr>
+          <td>⚡ Tasa de automatización de autorizaciones</td>
+          <td>% de solicitudes de autorización médica (prácticas, estudios, internaciones) procesadas automáticamente sin intervención manual. Reducir carga operativa del equipo.</td>
+          <td>Flujos de autorización en Health Cloud con reglas de negocio. Integración con SUME para validación automática de nomencladores. Expert Coaching: Health Cloud – Authorization Management.</td>
+        </tr>
+        <tr>
+          <td>⏱ Tiempo de respuesta en autorizaciones (TAT)</td>
+          <td>Tiempo promedio desde la solicitud de autorización hasta la resolución (aprobación, rechazo o derivación). Meta: reducir de días a horas para prácticas electivas y urgencias.</td>
+          <td>Service Cloud Cases para trazabilidad. SLAs configurados por tipo de práctica. Expert Coaching: Service Cloud – Case SLA &amp; Escalation. Dashboard de TAT por tipo de autorización.</td>
+        </tr>
+        <tr>
+          <td>🩺 Tiempo de asignación de diagnósticos (CDS)</td>
+          <td>Velocidad de asignación del diagnóstico principal (CIE-10) al caso clínico del afiliado. Impacta en la facturación y en la gestión de riesgo poblacional.</td>
+          <td>Health Cloud: campos de diagnóstico en Member Plan. Automatización de clasificación por código CIE-10. Expert Coaching: Health Cloud – Clinical Data Management.</td>
+        </tr>
+        <tr>
+          <td>👥 Tasa de retención de afiliados</td>
+          <td>Medir y reducir la tasa de baja voluntaria de afiliados, usando el ciclo de vida del miembro en Health Cloud como baseline.</td>
+          <td>Health Cloud: modelo de ciclo de vida del afiliado. Solution Design Architecture. Expert Coaching: Health Cloud – Member Lifecycle &amp; Retention.</td>
+        </tr>
+        <tr>
+          <td>🆕 Velocidad de alta de nuevos afiliados</td>
+          <td>Tiempo desde la solicitud hasta el alta completa del afiliado en Health Cloud con UM activo. Meta: &lt;24 hs hábiles.</td>
+          <td>Proceso automatizado de alta en Health Cloud con integración de firma digital y validación en SUME. Expert Coaching: Health Cloud – Onboarding. Revisión de flujos con Success Architect.</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="source-note">Métricas alineadas a las iniciativas del plan Signature 2026/2027: go-live UM — Utilization Management (Ene–Abr 2027) · integración con SUME · go-live Service Cloud + integraciones (Dic 2026–Feb 2027) · fuente: deck Signature Medife · CSS Score (Nov 22, 2026)</div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     SECCIÓN 5 — PRÓXIMOS PASOS
+════════════════════════════════════════════ -->
+<section id="proximos">
+  <div class="section-label">Próximos 24 meses</div>
+  <div class="section-title">Lo que viene: hoja de ruta 2027–2028</div>
+  <div class="section-divider"></div>
+
+  <!-- Roadmap phases — rediseño timeline -->
+  <div style="margin-bottom:28px;">
+
+    <!-- Línea de tiempo conectora -->
+    <div style="position:relative;display:flex;align-items:flex-start;gap:0;margin-bottom:0;">
+
+      <!-- Línea horizontal de fondo -->
+      <div style="position:absolute;top:28px;left:28px;right:28px;height:3px;background:linear-gradient(to right,#032D60,#0176D3,#5BC0F8,#90e0a0,#c3e8b0);border-radius:2px;z-index:0;"></div>
+
+      <!-- Fase 1 -->
+      <div style="flex:1;display:flex;flex-direction:column;align-items:center;position:relative;z-index:1;">
+        <div style="width:56px;height:56px;border-radius:50%;background:#032D60;color:white;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:900;box-shadow:0 4px 12px rgba(3,45,96,.35);margin-bottom:16px;flex-shrink:0;">1</div>
+        <div style="background:#032D60;border-radius:14px;padding:18px 16px;width:calc(100% - 16px);color:white;min-height:160px;">
+          <div style="font-size:9px;font-weight:700;letter-spacing:1px;text-transform:uppercase;opacity:.7;margin-bottom:6px;">Dic 26 – Feb 27</div>
+          <div style="font-size:13px;font-weight:800;line-height:1.3;margin-bottom:10px;">Go-Live Service Cloud + Perfil Unificado</div>
+          <ul style="font-size:11px;opacity:.85;padding-left:14px;line-height:1.7;margin:0;">
+            <li>Perfil único para todas las empresas</li>
+            <li>Service Cloud + apagado de Engage</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Fase 2 -->
+      <div style="flex:1;display:flex;flex-direction:column;align-items:center;position:relative;z-index:1;">
+        <div style="width:56px;height:56px;border-radius:50%;background:#0176D3;color:white;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:900;box-shadow:0 4px 12px rgba(1,118,211,.35);margin-bottom:16px;flex-shrink:0;">2</div>
+        <div style="background:#0176D3;border-radius:14px;padding:18px 16px;width:calc(100% - 16px);color:white;min-height:160px;">
+          <div style="font-size:9px;font-weight:700;letter-spacing:1px;text-transform:uppercase;opacity:.7;margin-bottom:6px;">Ene – Abr 27</div>
+          <div style="font-size:13px;font-weight:800;line-height:1.3;margin-bottom:10px;">Go-Live UM</div>
+          <ul style="font-size:11px;opacity:.85;padding-left:14px;line-height:1.7;margin:0;">
+            <li>Módulo Utilization Management</li>
+            <li>Integración Service Cloud + autorizaciones</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Fase 3 -->
+      <div style="flex:1;display:flex;flex-direction:column;align-items:center;position:relative;z-index:1;">
+        <div style="width:56px;height:56px;border-radius:50%;background:#5BC0F8;color:#032D60;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:900;box-shadow:0 4px 12px rgba(91,192,248,.35);margin-bottom:16px;flex-shrink:0;">3</div>
+        <div style="background:#E8F4FD;border-radius:14px;padding:18px 16px;width:calc(100% - 16px);border:2px solid #5BC0F8;min-height:160px;">
+          <div style="font-size:9px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#0176D3;margin-bottom:6px;">Mar 27</div>
+          <div style="font-size:13px;font-weight:800;color:var(--navy);line-height:1.3;margin-bottom:10px;">Migración Estándar de Sales</div>
+          <ul style="font-size:11px;color:var(--gray-dark);padding-left:14px;line-height:1.7;margin:0;">
+            <li>Adaptar Sales al modelo Households + Health Cloud</li>
+            <li>Eliminación de deuda técnica</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Fase 4 -->
+      <div style="flex:1;display:flex;flex-direction:column;align-items:center;position:relative;z-index:1;">
+        <div style="width:56px;height:56px;border-radius:50%;background:#34c759;color:white;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:900;box-shadow:0 4px 12px rgba(52,199,89,.35);margin-bottom:16px;flex-shrink:0;">4</div>
+        <div style="background:#f0faf3;border-radius:14px;padding:18px 16px;width:calc(100% - 16px);border:2px solid #34c759;min-height:160px;">
+          <div style="font-size:9px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#2a9e47;margin-bottom:6px;">2027</div>
+          <div style="font-size:13px;font-weight:800;color:var(--navy);line-height:1.3;margin-bottom:10px;">Go-Live PNM</div>
+          <ul style="font-size:11px;color:var(--gray-dark);padding-left:14px;line-height:1.7;margin:0;">
+            <li>Provider Network Management</li>
+            <li>Armado y satisfacción de red de proveedores</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Fase 5 -->
+      <div style="flex:1;display:flex;flex-direction:column;align-items:center;position:relative;z-index:1;">
+        <div style="width:56px;height:56px;border-radius:50%;background:#a8d8a8;color:#1a5c1a;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:900;box-shadow:0 4px 12px rgba(168,216,168,.5);margin-bottom:16px;flex-shrink:0;">5</div>
+        <div style="background:#f4fbf4;border-radius:14px;padding:18px 16px;width:calc(100% - 16px);border:2px solid #a8d8a8;min-height:160px;">
+          <div style="font-size:9px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#3a8a3a;margin-bottom:6px;">S2 2027 – 2028</div>
+          <div style="font-size:13px;font-weight:800;color:var(--navy);line-height:1.3;margin-bottom:10px;">Transformación Estratégica Finalizada</div>
+          <ul style="font-size:11px;color:var(--gray-dark);padding-left:14px;line-height:1.7;margin:0;">
+            <li>Consolidación y evolución de módulos</li>
+            <li>Agentforce, Marketing Cloud Next</li>
+            <li>IA + comunicación (Slack)</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Vision box -->
+    <div style="background:var(--blue-xlight);border-radius:10px;padding:16px 20px;margin-top:20px;border-left:4px solid var(--blue-mid);display:flex;align-items:center;gap:14px;">
+      <div style="font-size:28px;">🎯</div>
+      <div>
+        <div style="font-size:12px;font-weight:700;color:var(--navy);margin-bottom:3px;">Visión y foco estratégico</div>
+        <div style="font-size:13px;color:var(--gray-dark);">Lograr una visión 360 en cada interacción con el afiliado · Mejorar los procesos y la satisfacción final del cliente</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Next steps 30/60/90 -->
+  <div class="section-label" style="margin-bottom:4px;">Plan inmediato</div>
+  <div style="font-size:18px;font-weight:700;color:var(--navy);margin-bottom:4px;">Próximos 30 / 60 / 90 días</div>
+  <div style="height:3px;background:var(--navy);margin-bottom:20px;border-radius:2px;"></div>
+
+  <div class="ns-grid" style="margin-bottom:16px;">
+    <div class="ns-card p1">
+      <div class="ns-icon">🔐</div>
+      <div class="ns-body">
+        <h4>Resolver 5 brechas de seguridad críticas (30 días)</h4>
+        <p>Habilitar Toxicity Detection, Prompt Injection, Password Lifetime, deshabilitar setPassword API, configurar Password Assistance Message. Validar con ATHR.</p>
+        <div class="ns-chips"><span class="ns-chip">Admin SF + CSM</span><span class="ns-chip">Urgente</span></div>
+      </div>
+    </div>
+    <div class="ns-card p1">
+      <div class="ns-icon">📋</div>
+      <div class="ns-body">
+        <h4>ATHR — Completar sesión y aplicar recomendaciones (30 días)</h4>
+        <p>Annual Technical Health Review en curso (Prepare). Completar sesión de diagnóstico, revisar recomendaciones con el CTO y definir plan de remediación.</p>
+        <div class="ns-chips"><span class="ns-chip">Arquitectos SA</span><span class="ns-chip">En curso</span></div>
+      </div>
+    </div>
+    <div class="ns-card p2">
+      <div class="ns-icon">🗺️</div>
+      <div class="ns-body">
+        <h4>Completar armado de Value Maps y KPIs con baseline (30–60 días)</h4>
+        <p>Detectar indicadores claves del negocio de Medife. Validar las metas y KPIs propuestos con el sponsor ejecutivo. Establecer baseline de cada métrica para poder medir progreso.</p>
+        <div class="ns-chips"><span class="ns-chip">CSM + equipo Medife</span><span class="ns-chip">Workshop BVS</span></div>
+      </div>
+    </div>
+    <div class="ns-card p2">
+      <div class="ns-icon">🏥</div>
+      <div class="ns-body">
+        <h4>Health Cloud — Go live UM y Households (60 días)</h4>
+        <p>Acompañar el go live del módulo de Unidad de Miembros (UM) y Households. Verificar integración firma digital. Medir tiempo de alta de afiliados como primer KPI del modelo.</p>
+        <div class="ns-chips"><span class="ns-chip">Architect Health Cloud</span><span class="ns-chip">Success Guide</span></div>
+      </div>
+    </div>
+    <div class="ns-card p3">
+      <div class="ns-icon">👥</div>
+      <div class="ns-body">
+        <h4>Service Cloud — Go live Service + Households + Planes familiares (60 días)</h4>
+        <p>Acompañar el go live de Service Cloud integrado con Households y planes familiares. Validar circuito de casos, roles y perfiles. Habilitar métricas de FCR y AHT como primeros KPIs medibles.</p>
+        <div class="ns-chips"><span class="ns-chip">Expert Coaching Service</span><span class="ns-chip">CSM + SA</span></div>
+      </div>
+    </div>
+    <div class="ns-card p3">
+      <div class="ns-icon">📈</div>
+      <div class="ns-body">
+        <h4>Workshops de adopción por rol (60–90 días)</h4>
+        <p>Personalizar rutas de entrenamiento: equipo de ventas (cadences, scoring, automatizaciones), procesos (reportes, paneles, dashboards). Definir plan de certificaciones FY27.</p>
+        <div class="ns-chips"><span class="ns-chip">Expert Coaching</span><span class="ns-chip">Trailhead vouchers</span></div>
+      </div>
+    </div>
+    <div class="ns-card p4">
+      <div class="ns-icon">⚡</div>
+      <div class="ns-body">
+        <h4>Key Event Monitoring para épocas de alto volumen (90 días)</h4>
+        <p>Activar KEMs para picos de demanda (campañas de inscripción, renovaciones de cobertura). Pedir con 4 semanas de anticipación. Incluir Monitoring Trend Review periódico.</p>
+        <div class="ns-chips"><span class="ns-chip">ProM: KEM</span><span class="ns-chip">CSM + SA</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── INICIATIVAS FUTURAS ── -->
+  <div style="margin-top:36px;">
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:6px;">
+      <div style="width:4px;height:28px;background:var(--navy);border-radius:2px;"></div>
+      <div>
+        <div style="font-size:10px;font-weight:700;color:var(--blue-mid);letter-spacing:1px;text-transform:uppercase;">En evaluación · Horizonte 2027–2028</div>
+        <div style="font-size:18px;font-weight:800;color:var(--navy);">Posibles iniciativas a explorar juntos</div>
+      </div>
+    </div>
+    <p style="font-size:12px;color:var(--gray);margin-bottom:20px;margin-left:14px;">Estas iniciativas no están en el plan actual pero representan oportunidades estratégicas que proponemos evaluar con el negocio en 2027. Requieren análisis de caso de uso, ROI y priorización.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;">
+
+      <!-- Card 1: Marketing Cloud Next + Personalization -->
+      <div style="background:var(--white);border-radius:14px;padding:24px;border:1px solid var(--gray-light);border-top:4px solid #7B2FBE;box-shadow:0 2px 10px rgba(0,0,0,.05);">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;">
+          <div style="width:40px;height:40px;background:#F3E5F5;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px;">📣</div>
+          <div>
+            <div style="font-size:10px;font-weight:700;color:#7B2FBE;text-transform:uppercase;letter-spacing:.8px;">Marketing Cloud Next</div>
+            <div style="font-size:14px;font-weight:800;color:var(--navy);">Marketing + Personalization</div>
+          </div>
+        </div>
+        <p style="font-size:12px;color:var(--gray-dark);line-height:1.6;margin-bottom:14px;">Evaluar la incorporación de <strong>Marketing Cloud Next</strong> y el módulo de <strong>Personalization</strong> para orquestar comunicaciones con afiliados en base a comportamiento real: campañas de renovación, alertas de salud, comunicaciones segmentadas por grupo familiar.</p>
+        <div style="background:#F9F0FF;border-radius:8px;padding:10px 12px;font-size:11px;color:#5B1FA8;margin-bottom:12px;">
+          <strong>Caso de uso Medife:</strong> comunicaciones personalizadas a afiliados según etapa del ciclo de vida, grupo de edad y nivel de utilización del servicio.
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;">
+          <span style="background:#F3E5F5;color:#7B2FBE;padding:3px 10px;border-radius:20px;font-size:11px;font-weight:600;">Próxima nube a evaluar</span>
+          <span style="background:var(--gray-light);color:var(--gray-dark);padding:3px 10px;border-radius:20px;font-size:11px;">Workshop de discovery</span>
+        </div>
+      </div>
+
+      <!-- Card 2: Slack -->
+      <div style="background:var(--white);border-radius:14px;padding:24px;border:1px solid var(--gray-light);border-top:4px solid #4A154B;box-shadow:0 2px 10px rgba(0,0,0,.05);">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;">
+          <div style="width:40px;height:40px;background:#F4EAF4;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px;">💬</div>
+          <div>
+            <div style="font-size:10px;font-weight:700;color:#4A154B;text-transform:uppercase;letter-spacing:.8px;">Colaboración interna</div>
+            <div style="font-size:14px;font-weight:800;color:var(--navy);">Evaluación de Slack</div>
+          </div>
+        </div>
+        <p style="font-size:12px;color:var(--gray-dark);line-height:1.6;margin-bottom:14px;">Analizar la adopción de <strong>Slack</strong> como plataforma de colaboración interna integrada con Salesforce. Permitiría al equipo de Medife gestionar alertas de casos, aprobaciones y coordinación de equipos directamente desde el CRM, sin salir del flujo de trabajo.</p>
+        <div style="background:#F4EAF4;border-radius:8px;padding:10px 12px;font-size:11px;color:#4A154B;margin-bottom:12px;">
+          <strong>Caso de uso Medife:</strong> notificaciones de casos críticos al equipo médico, coordinación de gestión de afiliados entre áreas, y alertas automáticas de Health Cloud vía Slack.
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;">
+          <span style="background:#F4EAF4;color:#4A154B;padding:3px 10px;border-radius:20px;font-size:11px;font-weight:600;">Integración nativa con SF</span>
+          <span style="background:var(--gray-light);color:var(--gray-dark);padding:3px 10px;border-radius:20px;font-size:11px;">Evaluación licenciamiento</span>
+        </div>
+      </div>
+
+      <!-- Card 3: Agentforce en Service Console -->
+      <div style="background:var(--white);border-radius:14px;padding:24px;border:1px solid var(--gray-light);border-top:4px solid #0176D3;box-shadow:0 2px 10px rgba(0,0,0,.05);">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;">
+          <div style="width:40px;height:40px;background:#E3F2FD;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px;">🤖</div>
+          <div>
+            <div style="font-size:10px;font-weight:700;color:#0176D3;text-transform:uppercase;letter-spacing:.8px;">IA Generativa · Service & Marketing</div>
+            <div style="font-size:14px;font-weight:800;color:var(--navy);">Agentes de atención (Agentforce)</div>
+          </div>
+        </div>
+        <p style="font-size:12px;color:var(--gray-dark);line-height:1.6;margin-bottom:14px;">Evaluar la incorporación de <strong>agentes IA (Agentforce)</strong> en dos frentes: (1) en la <strong>consola de Service Cloud</strong> para asistir a los agentes humanos con resúmenes automáticos, next-best-action y sugerencias de respuesta; y (2) en los <strong>canales de Service y Marketing</strong> (web, app, WhatsApp) para atención autónoma de consultas frecuentes de afiliados.</p>
+        <div style="background:#E3F2FD;border-radius:8px;padding:10px 12px;font-size:11px;color:#01579B;margin-bottom:12px;">
+          <strong>Caso de uso Medife:</strong> agente IA que responde consultas de cobertura, estado de autorizaciones médicas y trámites de alta en canales digitales, 24/7, escalando a agente humano cuando es necesario.
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;">
+          <span style="background:#E3F2FD;color:#0176D3;padding:3px 10px;border-radius:20px;font-size:11px;font-weight:600;">Requiere Service Cloud activo</span>
+          <span style="background:var(--gray-light);color:var(--gray-dark);padding:3px 10px;border-radius:20px;font-size:11px;">Evaluación post Fase 2</span>
+          <span style="background:var(--yellow-light);color:var(--yellow);padding:3px 10px;border-radius:20px;font-size:11px;">Discovery con AE</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     SECCIÓN 6 — MODELO DE TRABAJO
+════════════════════════════════════════════ -->
+<section>
+  <div class="section-label">Gobernanza del partnership</div>
+  <div class="section-title">Cómo trabajamos juntos</div>
+  <div class="section-divider"></div>
+
+  <div class="stat-grid" style="grid-template-columns:repeat(4,1fr);">
+    <div class="stat-card" style="border-top:4px solid var(--red);">
+      <div style="font-size:11px;font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:.6px;margin-bottom:8px;">Semestral</div>
+      <div class="stat-card-label">Comité Ejecutivo</div>
+      <div class="stat-card-desc">CEO / CTO Medife + VP Salesforce LATAM. Estrategia, renovación y expansión.</div>
+    </div>
+    <div class="stat-card" style="border-top:4px solid var(--yellow);">
+      <div style="font-size:11px;font-weight:700;color:var(--yellow);text-transform:uppercase;letter-spacing:.6px;margin-bottom:8px;">Trimestral</div>
+      <div class="stat-card-label">Success Review (QSR)</div>
+      <div class="stat-card-desc">CTO + Gerencias + CSM + SA. Value Map, KPIs, roadmap de engagements.</div>
+    </div>
+    <div class="stat-card" style="border-top:4px solid var(--blue);">
+      <div style="font-size:11px;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.6px;margin-bottom:8px;">Mensual</div>
+      <div class="stat-card-label">Revisión operativa</div>
+      <div class="stat-card-desc">Equipo técnico Medife + CSM. Score, adopción, casos, próximos engagements.</div>
+    </div>
+    <div class="stat-card" style="border-top:4px solid var(--green);">
+      <div style="font-size:11px;font-weight:700;color:var(--green);text-transform:uppercase;letter-spacing:.6px;margin-bottom:8px;">Semanal</div>
+      <div class="stat-card-label">Ejecución semanal</div>
+      <div class="stat-card-desc">Admin SF + CSM. Issues, bloqueos, avance de proyectos en curso.</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     SECCIÓN: REPORTE DE CURSOS & CERTIFICACIONES
+     ══════════════════════════════════════════════════════════ -->
+<section id="cursos">
+  <div class="section-label">Trailhead Academy · Formación ILT &amp; Workshops</div>
+  <div class="section-title">Cursos y workshops realizados — 2026</div>
+  <div class="section-divider"></div>
+
+  <p style="color:var(--gray);margin-bottom:20px;font-size:13px;">Cursos Public (ILT multi-día) y Workshops virtuales (VIW) tomados por el equipo de Medife a través del plan Signature — sin costo adicional. Solo registros con asistencia confirmada (04 - Attended) y registrados (03 - Registered). Fuente: Org62 reporte <em>Workshops and Courses per account</em> · datos al 27/11/2026.</p>
+
+  <!-- Stats principales -->
+  <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:24px;">
+    <div style="background:var(--navy);color:white;border-radius:12px;padding:20px;text-align:center;">
+      <div style="font-size:40px;font-weight:800;line-height:1;">26</div>
+      <div style="font-size:11px;opacity:.8;margin-top:6px;">Registros totales</div>
+    </div>
+    <div style="background:var(--blue-xlight);border-radius:12px;padding:20px;text-align:center;border:1px solid var(--blue-light);">
+      <div style="font-size:40px;font-weight:800;color:var(--navy);line-height:1;">20</div>
+      <div style="font-size:11px;color:var(--gray-dark);margin-top:6px;">Cursos distintos</div>
+    </div>
+    <div style="background:var(--blue-xlight);border-radius:12px;padding:20px;text-align:center;border:1px solid var(--blue-light);">
+      <div style="font-size:40px;font-weight:800;color:var(--navy);line-height:1;">6</div>
+      <div style="font-size:11px;color:var(--gray-dark);margin-top:6px;">Personas capacitadas</div>
+    </div>
+    <div style="background:var(--blue-xlight);border-radius:12px;padding:20px;text-align:center;border:1px solid var(--blue-light);">
+      <div style="font-size:40px;font-weight:800;color:var(--navy);line-height:1;">42</div>
+      <div style="font-size:11px;color:var(--gray-dark);margin-top:6px;">Días de capacitación</div>
+    </div>
+    <div style="background:var(--green-light);border-radius:12px;padding:20px;text-align:center;border:1px solid #bbf7d0;">
+      <div style="font-size:26px;font-weight:800;color:var(--green);line-height:1;">USD 26.400</div>
+      <div style="font-size:11px;color:var(--green);margin-top:6px;font-weight:600;">Valor sin costo adicional</div>
+    </div>
+  </div>
+
+  <!-- Desglose Public vs Workshop -->
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:24px;">
+    <div style="background:var(--white);border-radius:12px;padding:18px 20px;border:1px solid var(--gray-light);border-left:4px solid var(--navy);">
+      <div style="font-size:11px;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:.8px;margin-bottom:10px;">📚 Cursos Public (ILT multi-día)</div>
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <div>
+          <div style="font-size:28px;font-weight:900;color:var(--navy);">6</div>
+          <div style="font-size:11px;color:var(--gray);">registros · 23 días · USD 13.800</div>
+        </div>
+        <div style="font-size:11px;color:var(--gray);text-align:right;line-height:1.6;">IND320 × 3 ✓<br>OMS435 × 2 📅<br>CRT101 × 1 ✓</div>
+      </div>
+    </div>
+    <div style="background:var(--white);border-radius:12px;padding:18px 20px;border:1px solid var(--gray-light);border-left:4px solid var(--blue-mid);">
+      <div style="font-size:11px;font-weight:700;color:var(--blue-mid);text-transform:uppercase;letter-spacing:.8px;margin-bottom:10px;">⚡ Workshops virtuales (VIW · 1 día)</div>
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <div>
+          <div style="font-size:28px;font-weight:900;color:var(--navy);">20</div>
+          <div style="font-size:11px;color:var(--gray);">registros · 19 días · USD 12.600</div>
+        </div>
+        <div style="font-size:11px;color:var(--gray);text-align:right;line-height:1.6;">SSC001 × 3<br>AIF002 × 3<br>ASC001 × 2 + 12 más</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Registros por persona -->
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:24px;">
+    <div style="background:var(--navy);color:white;border-radius:10px;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;">
+      <div>
+        <div style="font-size:13px;font-weight:700;">Ariel Chaves</div>
+        <div style="font-size:11px;opacity:.7;margin-top:2px;">Mayor inversor en formación</div>
+      </div>
+      <div style="font-size:30px;font-weight:900;">14</div>
+    </div>
+    <div style="background:var(--blue-xlight);border-radius:10px;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;border:1px solid var(--blue-light);">
+      <div>
+        <div style="font-size:13px;font-weight:700;color:var(--navy);">Natalia Sabella</div>
+        <div style="font-size:11px;color:var(--gray);margin-top:2px;">5 asistidas + 1 registrada</div>
+      </div>
+      <div style="font-size:30px;font-weight:900;color:var(--navy);">6</div>
+    </div>
+    <div style="background:var(--blue-xlight);border-radius:10px;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;border:1px solid var(--blue-light);">
+      <div>
+        <div style="font-size:13px;font-weight:700;color:var(--navy);">Francisco N. Lemos</div>
+        <div style="font-size:11px;color:var(--gray);margin-top:2px;">2 asistidas + 1 registrada</div>
+      </div>
+      <div style="font-size:30px;font-weight:900;color:var(--navy);">3</div>
+    </div>
+    <div style="background:var(--blue-xlight);border-radius:10px;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;border:1px solid var(--blue-light);">
+      <div>
+        <div style="font-size:13px;font-weight:700;color:var(--navy);">Nicolas Egiaian</div>
+        <div style="font-size:11px;color:var(--gray);margin-top:2px;">1 registro</div>
+      </div>
+      <div style="font-size:30px;font-weight:900;color:var(--navy);">1</div>
+    </div>
+    <div style="background:var(--blue-xlight);border-radius:10px;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;border:1px solid var(--blue-light);">
+      <div>
+        <div style="font-size:13px;font-weight:700;color:var(--navy);">Gabriela Aponte</div>
+        <div style="font-size:11px;color:var(--gray);margin-top:2px;">1 registro</div>
+      </div>
+      <div style="font-size:30px;font-weight:900;color:var(--navy);">1</div>
+    </div>
+    <div style="background:var(--blue-xlight);border-radius:10px;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;border:1px solid var(--blue-light);">
+      <div>
+        <div style="font-size:13px;font-weight:700;color:var(--navy);">Gabriel Criscione</div>
+        <div style="font-size:11px;color:var(--gray);margin-top:2px;">1 registro</div>
+      </div>
+      <div style="font-size:30px;font-weight:900;color:var(--navy);">1</div>
+    </div>
+  </div>
+
+  <!-- Tabla detalle completa -->
+  <div style="overflow-x:auto;margin-bottom:20px;">
+    <div style="font-size:13px;font-weight:700;color:var(--navy);margin-bottom:10px;">Detalle completo — 26 registros (solo asistidos y registrados)</div>
+    <table style="width:100%;border-collapse:collapse;background:var(--white);border-radius:12px;overflow:hidden;box-shadow:0 1px 8px rgba(0,0,0,.06);font-size:12px;">
+      <thead>
+        <tr style="background:var(--navy);color:white;">
+          <th style="padding:10px 14px;text-align:left;font-weight:700;">Tipo</th>
+          <th style="padding:10px 14px;text-align:left;font-weight:700;">Curso</th>
+          <th style="padding:10px 14px;text-align:left;font-weight:700;">Participante</th>
+          <th style="padding:10px 14px;text-align:center;font-weight:700;">Días</th>
+          <th style="padding:10px 14px;text-align:center;font-weight:700;">USD</th>
+          <th style="padding:10px 14px;text-align:left;font-weight:700;">Estado</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="background:#EEF2FF;"><td colspan="6" style="padding:7px 14px;font-size:11px;font-weight:700;color:#3730A3;letter-spacing:.6px;text-transform:uppercase;">📚 Cursos Public (ILT)</td></tr>
+        <tr style="background:var(--white);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#F3E5F5;color:#4A148C;padding:2px 7px;border-radius:4px;font-weight:700;">IND320</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);font-weight:600;">Administer Agentforce Health</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Ariel Chaves</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;font-weight:700;">4</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--green);font-weight:700;">2.400</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--green-light);color:var(--green);padding:2px 7px;border-radius:4px;font-weight:700;">Asistió ✓</span></td></tr>
+        <tr style="background:var(--blue-xlight);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#F3E5F5;color:#4A148C;padding:2px 7px;border-radius:4px;font-weight:700;">IND320</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);font-weight:600;">Administer Agentforce Health</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Natalia Sabella</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;font-weight:700;">4</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--green);font-weight:700;">2.400</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--green-light);color:var(--green);padding:2px 7px;border-radius:4px;font-weight:700;">Asistió ✓</span></td></tr>
+        <tr style="background:var(--white);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#FFF3E0;color:#E65100;padding:2px 7px;border-radius:4px;font-weight:700;">CRT101</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);font-weight:600;">Prepare for your Admin Certification Exam</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Ariel Chaves</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;font-weight:700;">1</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--green);font-weight:700;">600</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--green-light);color:var(--green);padding:2px 7px;border-radius:4px;font-weight:700;">Asistió ✓</span></td></tr>
+        <tr style="background:var(--blue-xlight);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#F3E5F5;color:#4A148C;padding:2px 7px;border-radius:4px;font-weight:700;">IND320</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);font-weight:600;">Administer Agentforce Health</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Gabriel Criscione</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;font-weight:700;">4</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--green);font-weight:700;">2.400</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--green-light);color:var(--green);padding:2px 7px;border-radius:4px;font-weight:700;">Asistió ✓</span></td></tr>
+        <tr style="background:var(--white);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#E3F2FD;color:#0D47A1;padding:2px 7px;border-radius:4px;font-weight:700;">OMS435</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);font-weight:600;">Build Guided Experiences with Omnistudio</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Francisco Nahuel Lemos</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;font-weight:700;">5</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--yellow);font-weight:700;">3.000</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--yellow-light);color:var(--yellow);padding:2px 7px;border-radius:4px;font-weight:700;">Registrado 📅</span></td></tr>
+        <tr style="background:var(--blue-xlight);"><td style="padding:9px 14px;border-bottom:2px solid var(--navy);"><span style="background:#E3F2FD;color:#0D47A1;padding:2px 7px;border-radius:4px;font-weight:700;">OMS435</span></td><td style="padding:9px 14px;border-bottom:2px solid var(--navy);font-weight:600;">Build Guided Experiences with Omnistudio</td><td style="padding:9px 14px;border-bottom:2px solid var(--navy);">Natalia Sabella</td><td style="padding:9px 14px;border-bottom:2px solid var(--navy);text-align:center;font-weight:700;">5</td><td style="padding:9px 14px;border-bottom:2px solid var(--navy);text-align:center;color:var(--yellow);font-weight:700;">3.000</td><td style="padding:9px 14px;border-bottom:2px solid var(--navy);"><span style="background:var(--yellow-light);color:var(--yellow);padding:2px 7px;border-radius:4px;font-weight:700;">Registrado 📅</span></td></tr>
+        <tr style="background:#E8F4FD;"><td colspan="6" style="padding:7px 14px;font-size:11px;font-weight:700;color:#0176D3;letter-spacing:.6px;text-transform:uppercase;">⚡ Workshops Virtuales (VIW)</td></tr>
+        <tr style="background:var(--white);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#E8F5E9;color:#2E7D32;padding:2px 7px;border-radius:4px;font-weight:700;">SSC001</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Manage Accounts and Contacts in Sales Cloud</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Nicolas Egiaian</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;">1</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--green);font-weight:700;">600</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--green-light);color:var(--green);padding:2px 7px;border-radius:4px;font-weight:700;">Asistió ✓</span></td></tr>
+        <tr style="background:var(--blue-xlight);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#FFF8E1;color:#F57F17;padding:2px 7px;border-radius:4px;font-weight:700;">ASC001</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Get Started with Case Management in Service Cloud</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Ariel Chaves</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;">1</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--green);font-weight:700;">600</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--green-light);color:var(--green);padding:2px 7px;border-radius:4px;font-weight:700;">Asistió ✓</span></td></tr>
+        <tr style="background:var(--white);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#E8EAF6;color:#283593;padding:2px 7px;border-radius:4px;font-weight:700;">AFS010</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Get Started with Agentforce Builder and Agent Script</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Ariel Chaves</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;">1</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--green);font-weight:700;">600</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--green-light);color:var(--green);padding:2px 7px;border-radius:4px;font-weight:700;">Asistió ✓</span></td></tr>
+        <tr style="background:var(--blue-xlight);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#E8F5E9;color:#2E7D32;padding:2px 7px;border-radius:4px;font-weight:700;">SSC005</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Build Reports and Dashboards in Sales Cloud</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Ariel Chaves</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;">1</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--green);font-weight:700;">600</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--green-light);color:var(--green);padding:2px 7px;border-radius:4px;font-weight:700;">Asistió ✓</span></td></tr>
+        <tr style="background:var(--white);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#ECEFF1;color:#37474F;padding:2px 7px;border-radius:4px;font-weight:700;">ADX008</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Design Home Pages for Every Role</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Ariel Chaves</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;">1</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--green);font-weight:700;">600</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--green-light);color:var(--green);padding:2px 7px;border-radius:4px;font-weight:700;">Asistió ✓</span></td></tr>
+        <tr style="background:var(--blue-xlight);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#FFF8E1;color:#F57F17;padding:2px 7px;border-radius:4px;font-weight:700;">ASC009</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Get Started with Agentforce Service Assistant</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Ariel Chaves</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;">1</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--green);font-weight:700;">600</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--green-light);color:var(--green);padding:2px 7px;border-radius:4px;font-weight:700;">Asistió ✓</span></td></tr>
+        <tr style="background:var(--white);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#E8F5E9;color:#2E7D32;padding:2px 7px;border-radius:4px;font-weight:700;">SSC001</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Manage Accounts and Contacts in Sales Cloud</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Ariel Chaves</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;">1</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--green);font-weight:700;">600</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--green-light);color:var(--green);padding:2px 7px;border-radius:4px;font-weight:700;">Asistió ✓</span></td></tr>
+        <tr style="background:var(--blue-xlight);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#F3E5F5;color:#4A148C;padding:2px 7px;border-radius:4px;font-weight:700;">ASC006</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Get Started with Einstein Bots</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Ariel Chaves</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;">1</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--green);font-weight:700;">600</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--green-light);color:var(--green);padding:2px 7px;border-radius:4px;font-weight:700;">Asistió ✓</span></td></tr>
+        <tr style="background:var(--white);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#FFF8E1;color:#F57F17;padding:2px 7px;border-radius:4px;font-weight:700;">ASC004</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Get Started with Salesforce Lightning Knowledge</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Ariel Chaves</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;">1</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--green);font-weight:700;">600</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--green-light);color:var(--green);padding:2px 7px;border-radius:4px;font-weight:700;">Asistió ✓</span></td></tr>
+        <tr style="background:var(--blue-xlight);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#E8F5E9;color:#2E7D32;padding:2px 7px;border-radius:4px;font-weight:700;">SSC003</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Manage Opportunities in Sales Cloud</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Ariel Chaves</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;">1</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--green);font-weight:700;">600</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--green-light);color:var(--green);padding:2px 7px;border-radius:4px;font-weight:700;">Asistió ✓</span></td></tr>
+        <tr style="background:var(--white);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#E8F5E9;color:#2E7D32;padding:2px 7px;border-radius:4px;font-weight:700;">SSC002</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Manage Leads in Sales Cloud</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Ariel Chaves</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;">1</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--green);font-weight:700;">600</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--green-light);color:var(--green);padding:2px 7px;border-radius:4px;font-weight:700;">Asistió ✓</span></td></tr>
+        <tr style="background:var(--blue-xlight);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#E8EAF6;color:#283593;padding:2px 7px;border-radius:4px;font-weight:700;">AGT504</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Sales Agent Activation</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Ariel Chaves</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;">2</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--green);font-weight:700;">1.200</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--green-light);color:var(--green);padding:2px 7px;border-radius:4px;font-weight:700;">Asistió ✓</span></td></tr>
+        <tr style="background:var(--white);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#E8F5E9;color:#2E7D32;padding:2px 7px;border-radius:4px;font-weight:700;">SSC001</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Manage Accounts and Contacts in Sales Cloud</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Natalia Sabella</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;">1</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--green);font-weight:700;">600</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--green-light);color:var(--green);padding:2px 7px;border-radius:4px;font-weight:700;">Asistió ✓</span></td></tr>
+        <tr style="background:var(--blue-xlight);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#FFF8E1;color:#F57F17;padding:2px 7px;border-radius:4px;font-weight:700;">ASC001</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Get Started with Case Mgmt in Agentforce for Service</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Natalia Sabella</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;">1</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--green);font-weight:700;">600</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--green-light);color:var(--green);padding:2px 7px;border-radius:4px;font-weight:700;">Asistió ✓</span></td></tr>
+        <tr style="background:var(--white);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#FCE4EC;color:#880E4F;padding:2px 7px;border-radius:4px;font-weight:700;">REV009</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Building Contracts in Revenue Cloud</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Francisco Nahuel Lemos</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;">1</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--green);font-weight:700;">600</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--green-light);color:var(--green);padding:2px 7px;border-radius:4px;font-weight:700;">Asistió ✓</span></td></tr>
+        <tr style="background:var(--blue-xlight);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#E8F5E9;color:#2E7D32;padding:2px 7px;border-radius:4px;font-weight:700;">SSC001</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Manage Accounts and Contacts in Sales Cloud</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Gabriela Aponte</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;">1</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--green);font-weight:700;">600</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--green-light);color:var(--green);padding:2px 7px;border-radius:4px;font-weight:700;">Asistió ✓</span></td></tr>
+        <tr style="background:var(--white);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#E3F2FD;color:#0D47A1;padding:2px 7px;border-radius:4px;font-weight:700;">OMS001</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Build Omnistudio Components with Standard Designers</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Natalia Sabella</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;">1</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--green);font-weight:700;">600</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--green-light);color:var(--green);padding:2px 7px;border-radius:4px;font-weight:700;">Asistió ✓</span></td></tr>
+        <tr style="background:var(--blue-xlight);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#E3F2FD;color:#0D47A1;padding:2px 7px;border-radius:4px;font-weight:700;">AIF002</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Get Started with Salesforce AI (Agentforce)</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Francisco Nahuel Lemos</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;">1</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--green);font-weight:700;">600</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--green-light);color:var(--green);padding:2px 7px;border-radius:4px;font-weight:700;">Asistió ✓</span></td></tr>
+        <tr style="background:var(--white);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#E3F2FD;color:#0D47A1;padding:2px 7px;border-radius:4px;font-weight:700;">AIF002</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Get Started with Salesforce AI (Agentforce)</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Natalia Sabella</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;">1</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--green);font-weight:700;">600</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--green-light);color:var(--green);padding:2px 7px;border-radius:4px;font-weight:700;">Asistió ✓</span></td></tr>
+        <tr style="background:var(--blue-xlight);"><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:#E3F2FD;color:#0D47A1;padding:2px 7px;border-radius:4px;font-weight:700;">AIF002</span></td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Get Started with Salesforce AI (Agentforce)</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);">Ariel Chaves</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;">1</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);text-align:center;color:var(--green);font-weight:700;">600</td><td style="padding:9px 14px;border-bottom:1px solid var(--gray-light);"><span style="background:var(--green-light);color:var(--green);padding:2px 7px;border-radius:4px;font-weight:700;">Asistió ✓</span></td></tr>
+      </tbody>
+      <tfoot>
+        <tr style="background:var(--navy);">
+          <td colspan="3" style="padding:11px 16px;color:white;font-weight:700;font-size:12px;">TOTAL — 26 registros · 20 cursos</td>
+          <td style="padding:11px 16px;color:white;font-weight:800;text-align:center;font-size:14px;">42</td>
+          <td style="padding:11px 16px;color:#86efac;font-weight:800;text-align:center;font-size:13px;">26.400</td>
+          <td style="padding:11px 16px;color:rgba(255,255,255,.7);font-size:12px;">días · USD total sin costo adicional</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div class="source-note">📌 <strong>Fuente:</strong> Org62 · Reporte <em>Workshops and Courses per account</em> · Account: MEDIFE ASOCIACION CIVIL · <strong>26 registros</strong> (6 Public ILT + 20 Workshops VIW) · 20 cursos distintos · 6 personas · <strong>USD 26.400</strong> en valor total sin costo adicional · solo registros 04 - Attended y 03 - Registered · datos al 27/11/2026.</div>
+
+  <div style="background:var(--blue-light);border-radius:10px;padding:16px 20px;font-size:12px;color:var(--navy);border-left:3px solid var(--blue);margin-top:16px;">
+    <strong>🎓 Ariel Chaves — 14 registros:</strong> el perfil con mayor inversión en formación del equipo. Cubre Agentforce Health (IND320), Service Cloud, AI (AIF002), OmniStudio, certificación Admin (CRT101) y Agentforce para ventas y servicio — referente técnico multi-cloud del equipo Medife.
+    <div style="margin-top:8px;"><strong>📝 CRT-101:</strong> preparación para la certificación de Salesforce Administrator completada. Próxima meta: rendir el examen de <em>Salesforce Certified Administrator</em>.</div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <strong>Medife Asociación Civil</strong> · Account ID: 001ed00000Ij7fk · Org ID: 00DfJ00000AmUpZ · Plan: Salesforce Signature<br>
+  <span style="margin-top:4px;display:block;">CSM: Veronica Aides · vaides@salesforce.com · Diciembre 2026 · Para uso externo con el cliente</span>
+</footer>
+
+</body>
+</html>
